@@ -77,7 +77,7 @@ streamlit run app_streamlit.py
 
 Follow the local URL printed in the terminal to open each interface.
 
-**Note:** The applications may require the dataset and generated feature files to be prepared first. Follow the project scripts and instructions, and verify the exact workflow before running.
+**Note:** The applications may require the dataset and generated feature files to be prepared first. Follow the project scripts and instructions, and verify the exact workflow before running from the bracher of MASTER not the main.
 
 ## Experiments and Evaluation
 
@@ -108,13 +108,13 @@ Results depend on dataset preparation, feature extraction settings, and evaluati
 
 ## Report and Demonstration
 
-**Project report:** To be added after the experiments and findings have been verified.
+**Project report:** https://github.com/Ambika2904/bird-visual-ai/blob/master/Final%20Report.md?utm 
 
-**Project showcase video:** To be added after the demonstration is recorded and uploaded.
+**Project showcase video:** https://www.youtube.com/@AmbikaTiwari-h9s 
 
 ## Acknowledgements
 
-The project uses the CUB-200-2011 dataset. Please cite and acknowledge the dataset according to the official dataset documentation and applicable terms.
+The project uses the CUB-200-2011 dataset. 
 
 ## Author
 
