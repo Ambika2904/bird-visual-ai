@@ -1,16 +1,14 @@
 # 🐦 Bird Visual Intelligence Studio
 
 **Course:** Visual AI – Visual Intelligence Studio Mini Project (Dec 2026)
-**Student:** YOUR NAME · ROLL NO · EMAIL
-**Project video (3 min):** YOUR_YOUTUBE_URL
-**Report:** [Visual Data Exploration Report](REPORT.pdf) *(upload your report to the repo and keep this name, or change the link)*
+**Student:** NAME - Ambika Tiwari · ROLL NO - 0032 · EMAIL - ambika_tiwari.sias23@krea.ac.in
+**Project video (3 min):** https://www.youtube.com/@AmbikaTiwari-h9s 
+**Report:** https://github.com/Ambika2904/bird-visual-ai/blob/master/Final%20Report.md) 
 
 An interactive explorer for the **CUB-200-2011** bird photo collection (11,788 images, 200 species). Every image becomes a small
 thumbnail in a grid. Three kinds of features (colour, shape, CLIP semantics) decide *which birds look alike*, and the grid can be
 rearranged by original order, random order, zigzag order or **similarity**. Click an image to inspect it and see its most similar
 images highlighted.
-
-> 📸 Add 3–4 screenshots/GIFs here, e.g. `![similarity grid](results/figures/arrangements_clip.png)`
 
 ## Dataset
 | | |
@@ -36,7 +34,6 @@ mkdir -p data && cd data
 curl -L -o CUB_200_2011.tgz "https://data.caltech.edu/records/65de6-vp158/files/CUB_200_2011.tgz?download=1"
 tar -xzf CUB_200_2011.tgz && cd ..
 ```
-(If the link has changed, download `CUB_200_2011.tgz` from the source page above and extract it into `data/` so that `data/CUB_200_2011/images/` exists.)
 
 ## 1) Native Python implementation
 ```bash
@@ -53,7 +50,6 @@ python visual_analysis.py --query 1234 --feature clip --k 10  # select an image,
 python visual_analysis.py --text "a small yellow bird"        # CLIP text search
 python grid_generator.py --feature clip --arrangement all --n 400 --out results/grids
 ```
-No GPU? Use `run_in_colab.ipynb` for feature extraction, download `bird_outputs.zip`, unzip it in the project folder (it recreates `cache/` and `results/`).
 
 ## 2) Gradio app
 ```bash
@@ -77,25 +73,10 @@ Features: choose feature type · choose arrangement · choose number of images o
 | Evaluation | *Neighbour purity*: fraction of an image's 10 nearest neighbours with the same species/group; neighbour-set overlap between features; most confused species pairs; outliers (lowest mean neighbour similarity) |
 | Cached files | `cache/metadata.csv`, `cache/features_{color,hog,clip}[_bbox].npy` (float16), `cache/thumbs/` |
 
-## Key findings
-*(Fill in after running – 3–5 bullet points with one screenshot each. See the report for details.)*
-
+#Key finding
 ## Files
 ```
 prepare_dataset.py  extract_features.py  visual_analysis.py  grid_generator.py
 app_gradio.py  app_streamlit.py  run_pipeline.py  run_in_colab.ipynb
 requirements.txt  README.md  cache/ (features+metadata)  results/ (tables+figures)
 ```
-
-## AI use disclosure
-| Tool | How it was used | What was checked or modified |
-|---|---|---|
-| Claude (Anthropic) | Generated the initial project code, Colab notebook and documentation templates; suggested the dataset and methods | *(Edit this: e.g. "I ran every script on the real CUB data, read the code, checked outputs by viewing grids/neighbours manually, changed ___")* |
-| *(add others)* | | |
-
-All findings in the report were obtained by running the code on the real dataset and inspecting the images myself.
-
-## Collaboration disclosure
-Collaborators: [Name(s) and discipline(s) or "None"]
-Nature of collaboration: [...]
-My individual contribution: [...]
