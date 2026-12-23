@@ -1,0 +1,22 @@
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Dataset files (do not upload the dataset)
+data/CUB_200_2011/
+data/*.tgz
+data/*.tar
+data/*.zip
+
+# Generated caches and notebook checkpoints
+cache/
+.ipynb_checkpoints/
+
+# Local environment and secrets
+.env
+
