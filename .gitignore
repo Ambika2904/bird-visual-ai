@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+CUB_200_2011/
+data/
+cache/
+results/
+*.tgz

@@ -1,0 +1,13 @@
+numpy>=1.24
+pandas>=2.0
+pillow>=10.0
+scipy>=1.10
+scikit-learn>=1.2
+scikit-image>=0.21
+matplotlib>=3.7
+tqdm>=4.65
+torch>=2.0
+transformers>=4.36
+gradio>=4.30
+streamlit>=1.35
+streamlit-image-coordinates>=0.1.6
