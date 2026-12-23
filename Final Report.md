@@ -1,7 +1,7 @@
 # Bird Visual Intelligence Studio: Visual Data Exploration Report
 
 **Name:** Ambika Tiwari  
-**GitHub Repository:** https://github.com/Ambika2904/bird-visual-ai  
+**GitHub Repository:** https://github.com/Ambika2904/bird-visual-ai/tree/master 
 **Project Video:** (http://www.youtube.com/@AmbikaTiwari-h9s) 
 
 ## 1. Introduction and Motivation
